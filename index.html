@@ -1,0 +1,1746 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO -->
+    <meta name="description" content="30 exercices pratiques et 7 mini-projets pour maîtriser le MOIS 2 : CSS avancé, Flexbox, Grid, Responsive Design, Figma, JavaScript et Accessibilité. Formation DWWM MODE 83 Draguignan.">
+    <meta name="keywords" content="exercices CSS3, Flexbox, Grid, Responsive, Figma, JavaScript, accessibilité, DWWM, MODE 83">
+    <meta name="author" content="MODE 83 - Jean-Claude Ferré">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.mode83.fr/formation-dwwm-mois2-exercices">
+    <meta http-equiv="Content-Language" content="fr">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="MODE 83">
+    <meta property="og:title" content="Exercices MOIS 2 - CSS avancé & maquettage | Formation DWWM 2026">
+    <meta property="og:description" content="30 exercices et 7 mini-projets pour maîtriser CSS avancé, Responsive Design, Figma, JavaScript et Accessibilité.">
+    <meta property="og:url" content="https://www.mode83.fr/formation-dwwm-mois2-exercices">
+    <meta property="og:image" content="https://www.mode83.fr/assets/images/og-exercices-mois2.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Exercices MOIS 2 CSS avancé">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Exercices MOIS 2 - CSS avancé & maquettage">
+    <meta name="twitter:description" content="30 exercices et 7 mini-projets pratiques">
+    <meta name="twitter:image" content="https://www.mode83.fr/assets/images/og-exercices-mois2.jpg">
+    
+    <!-- Mobile & Performance -->
+    <meta name="theme-color" content="#0a1628">
+    <meta name="msapplication-TileColor" content="#0a1628">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/webp" href="images/favicon.webp">
+    <title>Exercices pratiques MOIS 2 - CSS avancé & maquettage | Formation DWWM 2026 | MODE 83</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Skip Link -->
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scrollProgress" role="progressbar" aria-label="Progression" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+
+    <!-- Animated Background -->
+    <div class="bg-animated" aria-hidden="true"></div>
+    <div class="grid-pattern" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top" id="navbar">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-code-slash me-2"></i>MODE 83 DRAGUIGNAN
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Bouton de navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto" style="font-size: 1.3rem;">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Retour au cours</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#exercices">Exercices</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projets">Mini-projets</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <main id="main-content" role="main">
+    <section class="hero-section" id="accueil">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-12">
+                    <div class="hero-badge" style="font-size: 1.2rem;">
+                        <i class="bi bi-clipboard-check-fill me-2"></i>
+                        MOIS 2 • Exercices et mini-projets pratiques
+                    </div>
+                    <div class="hero-title-wrapper">
+                         <h1 class="hero-title">
+                            Mettez en pratique<br>
+                            <span class="gradient-text">vos nouvelles compétences</span>
+                         </h1>
+
+                         <img
+                            src="images/favicon.webp"
+                            alt="Exercices pratiques CSS avancé & maquettage - Mois 2"
+                            class="hero-title-image"
+                         />
+                    </div>
+
+                    <p class="hero-subtitle" style="font-size: 1.4rem;">
+                        30 exercices progressifs et 7 mini-projets pour consolider vos acquis en CSS avancé, responsive design, figma, javaScript et accessibilité. 
+                        Chaque exercice vous rapproche de la maîtrise du développement front-end moderne !
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-value">30</span>
+                            <span class="stat-label">Exercices</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">7</span>
+                            <span class="stat-label">Mini-projets</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">3</span>
+                            <span class="stat-label">Niveaux</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">100%</span>
+                            <span class="stat-label">Pratique</span>
+                        </div>
+                    </div>
+                    <div class="hero-buttons" >
+                        <a href="#exercices" class="btn btn-gradient" style="font-size: 1.2rem;">
+                            <i class="bi bi-play-circle me-2"></i>Commencer les exercices
+                        </a>
+                        <a href="#projets" class="btn btn-outline-light-custom" style="font-size: 1.2rem;">
+                            <i class="bi bi-rocket me-2"></i>Voir les mini-projets
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructions -->
+    <section class="section" style="padding-top: 50px;">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="glass-card fade-in">
+                        <h2 class="mb-4"><i class="bi bi-lightbulb me-2" style="color: var(--accent-orange);"></i>Consignes importantes</h2>
+                        <div class="row g-4">
+                            <div class="col-md-4">
+                                <div class="instruction-item">
+                                    <div class="instruction-icon">
+                                        <i class="bi bi-folder-plus"></i>
+                                    </div>
+                                    <h3>Créez un dossier</h3>
+                                    <p style="font-size: 1.2rem;">Pour chaque exercice, créez un dossier séparé avec les fichiers HTML, CSS et JS nécessaires.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="instruction-item">
+                                    <div class="instruction-icon">
+                                        <i class="bi bi-code-square"></i>
+                                    </div>
+                                    <h3>Codez sans copier</h3>
+                                    <p style="font-size: 1.2rem;">Tapez le code vous-même pour développer votre mémoire musculaire et comprendre chaque propriété CSS.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="instruction-item">
+                                    <div class="instruction-icon">
+                                        <i class="bi bi-check-circle"></i>
+                                    </div>
+                                    <h3>Testez et validez</h3>
+                                    <p style="font-size: 1.2rem;">Testez le responsive avec les DevTools (F12) et vérifiez l'accessibilité avec Lighthouse.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exercices Section -->
+    <section class="section" id="exercices">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-badge" style="font-size: 1.2rem;"><i class="bi bi-journal-code me-2"></i>Exercices</span>
+                <h2 class="section-title">30 exercices progressifs</h2>
+                <p class="section-desc" style="font-size: 1.3rem;">Du débutant au niveau avancé</p>
+            </div>
+
+            <!-- Légende des niveaux -->
+            <div class="row mb-4 fade-in">
+                <div class="col-lg-10 mx-auto">
+                    <div class="difficulty-legend">
+                        <div class="difficulty-item">
+                            <span class="badge-difficulty beginner">Débutant</span>
+                            <span class="difficulty-desc" style="font-size: 1.2rem;">Bases et concepts simples</span>
+                        </div>
+                        <div class="difficulty-item">
+                            <span class="badge-difficulty intermediate">Intermédiaire</span>
+                            <span class="difficulty-desc" style="font-size: 1.2rem;">Combinaison de plusieurs concepts</span>
+                        </div>
+                        <div class="difficulty-item">
+                            <span class="badge-difficulty advanced">Avancé</span>
+                            <span class="difficulty-desc" style="font-size: 1.2rem;">Exercices complets et complexes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EXERCICES DÉBUTANTS (1-8) -->
+            <h3 class="text-center mb-4 fade-in" style="color: var(--accent-green);">
+                <i class="bi bi-star-fill me-2"></i>Niveau débutant
+            </h3>
+
+            <div class="row g-4">
+                <!-- Exercice 1 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">01</span>
+                            <span class="badge-difficulty beginner">Débutant</span>
+                        </div>
+                        <h4 class="exercise-title">Menu Flexbox horizontal</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Flexbox</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez un menu de navigation horizontal avec Flexbox. Les éléments doivent être espacés uniformément 
+                            avec `justify-content: space-between`.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Utiliser `display: flex`</li>
+                                <li>Maîtriser `justify-content` et `align-items`</li>
+                                <li>Ajouter du `gap` entre les éléments</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>20 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 2 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">02</span>
+                            <span class="badge-difficulty beginner">Débutant</span>
+                        </div>
+                        <h4 class="exercise-title">Carte produit avec Flexbox</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Flexbox</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez une carte produit (image, titre, description, bouton) en utilisant Flexbox 
+                            avec `flex-direction: column`.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Maîtriser `flex-direction: column`</li>
+                                <li>Utiliser `flex-grow` et `flex-shrink`</li>
+                                <li>Centrer le contenu verticalement</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>25 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 3 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">03</span>
+                            <span class="badge-difficulty beginner">Débutant</span>
+                        </div>
+                        <h4 class="exercise-title">Grille 3x3 simple</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Grid</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez une grille de 9 carrés colorés (3 colonnes x 3 lignes) en utilisant CSS Grid 
+                            avec `grid-template-columns: repeat(3, 1fr)`.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Utiliser `display: grid`</li>
+                                <li>Maîtriser `grid-template-columns` et `repeat()`</li>
+                                <li>Ajouter du `gap` entre les cellules</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>20 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 4 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">04</span>
+                            <span class="badge-difficulty beginner">Débutant</span>
+                        </div>
+                        <h4 class="exercise-title">Animation au survol</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Animations</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez des cartes qui s'agrandissent et changent de couleur au survol avec `transition` 
+                            et `transform: scale()`.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Utiliser `transition: all 0.3s ease`</li>
+                                <li>Maîtriser `transform: scale(1.1)`</li>
+                                <li>Ajouter un effet de shadow</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>20 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 5 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">05</span>
+                            <span class="badge-difficulty beginner">Débutant</span>
+                        </div>
+                        <h4 class="exercise-title">Menu mobile responsive</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Media Queries</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez un menu horizontal sur desktop qui devient vertical sur mobile 
+                            avec `@media (max-width: 768px)`.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Utiliser `@media queries`</li>
+                                <li>Passer de `flex-direction: row` à `column`</li>
+                                <li>Adapter les espacements pour mobile</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>30 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 6 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">06</span>
+                            <span class="badge-difficulty beginner">Débutant</span>
+                        </div>
+                        <h4 class="exercise-title">Grille responsive 3-2-1</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Grid Responsive</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez une grille qui affiche 3 colonnes sur desktop, 2 sur tablette et 1 sur mobile 
+                            avec CSS Grid et media queries.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Utiliser Grid avec media queries</li>
+                                <li>Adapter `grid-template-columns` selon l'écran</li>
+                                <li>Approche mobile-first</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>35 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 7 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">07</span>
+                            <span class="badge-difficulty beginner">Débutant</span>
+                        </div>
+                        <h4 class="exercise-title">Bouton animé simple</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Keyframes</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez un bouton avec une animation de pulsation continue en utilisant `@keyframes` 
+                            et `animation`.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Créer une animation avec `@keyframes`</li>
+                                <li>Utiliser `animation: nom durée ease infinite`</li>
+                                <li>Animer le `transform: scale()`</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>25 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 8 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">08</span>
+                            <span class="badge-difficulty beginner">Débutant</span>
+                        </div>
+                        <h4 class="exercise-title">Formulaire accessible</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">Accessibilité</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez un formulaire avec labels, required, aria-label et focus visible 
+                            pour une accessibilité optimale.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Associer chaque input à un label</li>
+                                <li>Ajouter des attributs `required` et `aria-label`</li>
+                                <li>Styliser le `focus` visible</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>30 minutes
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EXERCICES INTERMÉDIAIRES (9-15) -->
+            <h3 class="text-center mt-5 mb-4 fade-in" style="color: var(--accent-cyan);">
+                <i class="bi bi-star-fill me-2"></i><i class="bi bi-star-fill me-2"></i>Niveau intermédiaire
+            </h3>
+
+            <div class="row g-4">
+                <!-- Exercice 9 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">09</span>
+                            <span class="badge-difficulty intermediate">Intermédiaire</span>
+                        </div>
+                        <h4 class="exercise-title">Layout Header-Sidebar-Content</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">CSS Grid</span>
+                            <span class="tag">Layout</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez un layout classique avec header en haut, sidebar à gauche et zone de contenu 
+                            principale en utilisant `grid-template-areas`.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Maîtriser `grid-template-areas`</li>
+                                <li>Utiliser `grid-area` sur les éléments</li>
+                                <li>Créer un layout responsive</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>45 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 10 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">10</span>
+                            <span class="badge-difficulty intermediate">Intermédiaire</span>
+                        </div>
+                        <h4 class="exercise-title">Galerie d'images responsive</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">CSS Grid</span>
+                            <span class="tag">Responsive</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez une galerie photo qui s'adapte automatiquement avec `grid-template-columns: repeat(auto-fit, minmax(250px, 1fr))`.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Utiliser `auto-fit` et `minmax()`</li>
+                                <li>Responsive sans media queries</li>
+                                <li>Gérer le ratio des images</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>50 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 11 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">11</span>
+                            <span class="badge-difficulty intermediate">Intermédiaire</span>
+                        </div>
+                        <h4 class="exercise-title">Animation de chargement</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Keyframes</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez un spinner de chargement animé avec des cercles qui tournent en boucle 
+                            en utilisant `@keyframes` et `transform: rotate()`.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Animer la rotation avec `transform: rotate(360deg)`</li>
+                                <li>Créer une animation fluide et infinie</li>
+                                <li>Utiliser `animation-timing-function`</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>40 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 12 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">12</span>
+                            <span class="badge-difficulty intermediate">Intermédiaire</span>
+                        </div>
+                        <h4 class="exercise-title">Cards responsive Mobile-first</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Mobile-first</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Adoptez l'approche mobile-first : commencez par le CSS mobile (1 colonne), 
+                            puis ajoutez des media queries avec `min-width` pour tablette et desktop.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Commencer par les styles mobile</li>
+                                <li>Utiliser `@media (min-width: 768px)`</li>
+                                <li>Progressive enhancement</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>55 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 13 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">13</span>
+                            <span class="badge-difficulty intermediate">Intermédiaire</span>
+                        </div>
+                        <h4 class="exercise-title">Navigation sticky responsive</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Sticky</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez une navbar qui reste fixée en haut lors du scroll avec `position: sticky` 
+                            et qui devient un menu hamburger sur mobile.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Utiliser `position: sticky`</li>
+                                <li>Créer un menu hamburger CSS</li>
+                                <li>Gérer le menu mobile avec checkbox</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>60 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 14 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">14</span>
+                            <span class="badge-difficulty intermediate">Intermédiaire</span>
+                        </div>
+                        <h4 class="exercise-title">Maquette Figma simple</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">Figma</span>
+                            <span class="tag">Design</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Sur Figma, créez un wireframe de page d'accueil avec header, hero section, 
+                            3 cards de services et footer. Exportez en PNG.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Créer des Frames pour chaque section</li>
+                                <li>Utiliser les outils Rectangle, Text, etc.</li>
+                                <li>Respecter une grille de 12 colonnes</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>90 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 15 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">15</span>
+                            <span class="badge-difficulty intermediate">Intermédiaire</span>
+                        </div>
+                        <h4 class="exercise-title">Manipulation DOM simple</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">DOM</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Avec JavaScript, changez le texte d'un h1 et la couleur d'un bouton au clic. 
+                            Utilisez `document.querySelector()` et `addEventListener()`.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Sélectionner des éléments avec `querySelector()`</li>
+                                <li>Écouter un événement `click`</li>
+                                <li>Modifier `textContent` et `style`</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>40 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 16 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">16</span>
+                            <span class="badge-difficulty intermediate">Intermédiaire</span>
+                        </div>
+                        <h4 class="exercise-title">Dark Mode avec CSS Variables</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Variables</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Implémentez un système de dark mode complet en utilisant les variables CSS (--color-bg, --color-text, etc.) 
+                            et JavaScript pour changer le thème avec un bouton toggle.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Créer des variables CSS pour les couleurs</li>
+                                <li>Définir un thème dark avec `:root[data-theme="dark"]`</li>
+                                <li>Toggle entre thèmes avec JavaScript</li>
+                                <li>Sauvegarder le choix dans localStorage</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>60 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 17 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">17</span>
+                            <span class="badge-difficulty intermediate">Intermédiaire</span>
+                        </div>
+                        <h4 class="exercise-title">Accordéon responsive</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Accessibilité</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez un composant accordéon (FAQ) accessible au clavier avec animations d'ouverture/fermeture 
+                            et icônes qui tournent. Utilisez aria-expanded pour l'accessibilité.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Gérer l'état ouvert/fermé avec JavaScript</li>
+                                <li>Animer le `max-height` pour l'ouverture</li>
+                                <li>Navigation clavier (Enter, Space, flèches)</li>
+                                <li>Attributs ARIA (aria-expanded, aria-controls)</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>70 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 18 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">18</span>
+                            <span class="badge-difficulty intermediate">Intermédiaire</span>
+                        </div>
+                        <h4 class="exercise-title">Modal popup accessible</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Accessibilité</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez une modal (popup) qui s'ouvre/ferme avec animations, piège le focus à l'intérieur, 
+                            se ferme avec Échap et empêche le scroll du body. Totalement accessible.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Overlay avec backdrop sombre</li>
+                                <li>Animation d'apparition (scale + opacity)</li>
+                                <li>Focus trap (focus reste dans la modal)</li>
+                                <li>Fermeture avec Échap ou clic overlay</li>
+                                <li>Bloquer le scroll avec `overflow: hidden`</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>75 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 19 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">19</span>
+                            <span class="badge-difficulty intermediate">Intermédiaire</span>
+                        </div>
+                        <h4 class="exercise-title">Système de tabs interactif</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">ARIA</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez un système d'onglets (tabs) avec contenu qui change dynamiquement au clic. 
+                            Navigation clavier (flèches gauche/droite) et indicateur visuel sous l'onglet actif.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Afficher/masquer le contenu avec JavaScript</li>
+                                <li>Indicateur visuel (barre) qui se déplace</li>
+                                <li>Navigation avec flèches gauche/droite</li>
+                                <li>Roles ARIA (tablist, tab, tabpanel)</li>
+                                <li>Animation de transition entre tabs</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>65 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 20 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">20</span>
+                            <span class="badge-difficulty intermediate">Intermédiaire</span>
+                        </div>
+                        <h4 class="exercise-title">Filtres de galerie dynamiques</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">CSS Grid</span>
+                            <span class="tag">Animations</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez une galerie d'images avec filtres par catégorie (Tout, Nature, Ville, Portrait). 
+                            Les images se filtrent avec animations et compteur d'éléments visible.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Filtrer les éléments avec `data-category`</li>
+                                <li>Animation fade + scale sur filtrage</li>
+                                <li>Bouton actif avec classe CSS</li>
+                                <li>Afficher le nombre d'items visibles</li>
+                                <li>Grid responsive avec auto-fit</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>80 minutes
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EXERCICES AVANCÉS (21-30) -->
+            <h3 class="text-center mt-5 mb-4 fade-in" style="color: var(--accent-orange);">
+                <i class="bi bi-star-fill me-2"></i><i class="bi bi-star-fill me-2"></i><i class="bi bi-star-fill me-2"></i>Niveau avancé
+            </h3>
+
+            <div class="row g-4">
+                <!-- Exercice 21 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">21</span>
+                            <span class="badge-difficulty advanced">Avancé</span>
+                        </div>
+                        <h4 class="exercise-title">Dashboard avec Grid complexe</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">CSS Grid</span>
+                            <span class="tag">Layout</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez un dashboard avec sidebar, header, zone principale et widgets en utilisant 
+                            Grid avancé avec `grid-template-areas` et éléments qui s'étendent sur plusieurs colonnes/lignes.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Layout Grid complexe avec `grid-template-areas`</li>
+                                <li>Éléments qui span plusieurs zones</li>
+                                <li>Responsive avec réorganisation du layout</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>120 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 22 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">22</span>
+                            <span class="badge-difficulty advanced">Avancé</span>
+                        </div>
+                        <h4 class="exercise-title">Carrousel d'images animé</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Animations</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez un carrousel d'images qui défile automatiquement avec des animations CSS 
+                            complexes (slide, fade) et navigation dots.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Animations `@keyframes` avancées</li>
+                                <li>Transitions entre images</li>
+                                <li>Navigation avec radio buttons stylisés</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>90 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 23 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">23</span>
+                            <span class="badge-difficulty advanced">Avancé</span>
+                        </div>
+                        <h4 class="exercise-title">Site multi-breakpoints</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">Responsive</span>
+                            <span class="tag">Media Queries</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez une page complète avec 5 breakpoints (mobile, phablet, tablette, desktop, large desktop) 
+                            et layout différent pour chacun.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Gérer 5 breakpoints différents</li>
+                                <li>Layouts différents selon la taille</li>
+                                <li>Images responsive avec `srcset`</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>150 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 24 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">24</span>
+                            <span class="badge-difficulty advanced">Avancé</span>
+                        </div>
+                        <h4 class="exercise-title">Prototype interactif Figma</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">Figma</span>
+                            <span class="tag">Prototype</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez un prototype interactif complet avec 5 écrans reliés par des interactions 
+                            (clics, hovers, transitions). Ajoutez des composants réutilisables.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Créer 5 écrans complets (accueil, liste, détail, panier, contact)</li>
+                                <li>Relier avec des interactions (On Click, On Hover)</li>
+                                <li>Créer des composants et variants</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>180 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 25 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">25</span>
+                            <span class="badge-difficulty advanced">Avancé</span>
+                        </div>
+                        <h4 class="exercise-title">Application accessible complète</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">Accessibilité</span>
+                            <span class="tag">WCAG</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez une page web totalement accessible : navigation clavier, lecteur d'écran, 
+                            contraste AA, ARIA, skip links, focus visible. Testez avec Lighthouse et WAVE.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Score Lighthouse Accessibilité 100%</li>
+                                <li>Navigation complète au clavier</li>
+                                <li>Attributs ARIA corrects</li>
+                                <li>Contraste des couleurs AAA</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>120 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 26 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">26</span>
+                            <span class="badge-difficulty advanced">Avancé</span>
+                        </div>
+                        <h4 class="exercise-title">Application To-Do List complète</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">localStorage</span>
+                            <span class="tag">CRUD</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez une application To-Do List complète avec ajout, suppression, modification, filtres (Toutes/Actives/Complétées), 
+                            compteur et sauvegarde dans localStorage. Interface moderne et responsive.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>CRUD complet (Create, Read, Update, Delete)</li>
+                                <li>Filtres fonctionnels avec changement d'état</li>
+                                <li>Persistance des données avec localStorage</li>
+                                <li>Drag & drop pour réorganiser les tâches</li>
+                                <li>Compteur de tâches actives/complétées</li>
+                                <li>Animation des transitions et suppressions</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>180 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 27 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">27</span>
+                            <span class="badge-difficulty advanced">Avancé</span>
+                        </div>
+                        <h4 class="exercise-title">API Weather Dashboard</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">API</span>
+                            <span class="tag">Fetch</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez un dashboard météo qui utilise l'API OpenWeatherMap pour afficher la météo actuelle 
+                            et les prévisions sur 5 jours. Géolocalisation et recherche par ville avec animations.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Appel API avec `fetch()` et gestion async/await</li>
+                                <li>Géolocalisation du navigateur</li>
+                                <li>Recherche de ville avec autocomplete</li>
+                                <li>Affichage des données avec icônes animées</li>
+                                <li>Graphique des températures (Chart.js)</li>
+                                <li>Gestion des erreurs et loading states</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>200 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 28 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">28</span>
+                            <span class="badge-difficulty advanced">Avancé</span>
+                        </div>
+                        <h4 class="exercise-title">Panier e-commerce interactif</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">DOM</span>
+                            <span class="tag">Calculs</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Développez un système de panier d'achat complet avec ajout de produits, modification des quantités, 
+                            calcul automatique (sous-total, TVA, frais de port, total), codes promo et confirmation de commande.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Gestion des quantités (+, -, input manuel)</li>
+                                <li>Calculs dynamiques (sous-total, TVA 20%, total)</li>
+                                <li>Suppression d'articles avec animation</li>
+                                <li>Code promo fonctionnel (-10%, -15%, livraison gratuite)</li>
+                                <li>Sauvegarde panier dans localStorage</li>
+                                <li>Badge de compteur sur l'icône panier</li>
+                                <li>Modal de confirmation de commande</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>210 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 29 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">29</span>
+                            <span class="badge-difficulty advanced">Avancé</span>
+                        </div>
+                        <h4 class="exercise-title">Quiz interactif avec résultats</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Logic</span>
+                            <span class="tag">UX</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez un quiz multi-questions (10 questions) avec choix multiples, barre de progression, 
+                            timer par question, feedback visuel immédiat et écran de résultats avec score et correction détaillée.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Navigation entre questions avec transitions</li>
+                                <li>Barre de progression animée</li>
+                                <li>Timer compte à rebours (30s par question)</li>
+                                <li>Feedback correct/incorrect avec couleurs</li>
+                                <li>Calcul du score et pourcentage</li>
+                                <li>Écran récapitulatif avec corrections</li>
+                                <li>Possibilité de recommencer le quiz</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>190 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 30 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">30</span>
+                            <span class="badge-difficulty advanced">Avancé</span>
+                        </div>
+                        <h4 class="exercise-title">Portfolio complet responsive & accessible</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">Projet complet</span>
+                            <span class="tag">Design</span>
+                            <span class="tag">Accessibilité</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez votre portfolio personnel professionnel de A à Z : maquette Figma, intégration HTML/CSS/JS, 
+                            responsive parfait, animations, formulaire de contact fonctionnel, accessibilité WCAG AAA et SEO optimisé.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Maquette Figma complète (3 pages minimum)</li>
+                                <li>Hero animé avec parallax subtil</li>
+                                <li>Section projets avec filtres interactifs</li>
+                                <li>Formulaire de contact avec validation</li>
+                                <li>Dark mode avec transition fluide</li>
+                                <li>Performance Lighthouse 90+ sur tous les scores</li>
+                                <li>Accessibilité WCAG AAA (100% Lighthouse)</li>
+                                <li>SEO: meta tags, structured data, sitemap</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>300+ minutes
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mini-Projets Section -->
+    <section class="section bg-darker" id="projets">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-badge" style="font-size: 1.2rem;"><i class="bi bi-rocket-takeoff me-2"></i>Mini-projets</span>
+                <h2 class="section-title">7 projets de synthèse</h2>
+                <p class="section-desc" style="font-size: 1.4rem;">Mettez en pratique toutes vos compétences</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Projet 1 -->
+                <div class="col-lg-6 fade-in">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="project-number">PROJET 1</span>
+                            <span class="project-duration" style="font-size: 1.2rem;"><i class="bi bi-clock me-2"></i>6-8 heures</span>
+                        </div>
+                        <h3 class="project-title">
+                            <i class="bi bi-window-desktop me-2" style="color: var(--accent-blue);"></i>
+                            Landing page responsive moderne
+                        </h3>
+                        <div class="project-tags">
+                            <span class="tag-project">Flexbox</span>
+                            <span class="tag-project">Grid</span>
+                            <span class="tag-project">Responsive</span>
+                            <span class="tag-project">Animations</span>
+                        </div>
+                        <p class="project-desc">
+                            Créez une landing page complète et moderne pour un produit fictif avec : 
+                            Hero section animée, section features avec Grid, galerie Flexbox, 
+                            pricing cards, formulaire de contact. Totalement responsive (mobile-first).
+                        </p>
+                        <div class="project-requirements">
+                            <h4><i class="bi bi-check2-square me-2"></i>Exigences techniques :</h4>
+                            <ul>
+                                <li><strong>Hero section</strong> : Flexbox avec image et CTA, animation au chargement</li>
+                                <li><strong>Features section</strong> : CSS Grid 3 colonnes (responsive 3-2-1)</li>
+                                <li><strong>Galerie</strong> : Grid responsive avec auto-fit</li>
+                                <li><strong>Pricing cards</strong> : Flexbox avec animations hover</li>
+                                <li><strong>Formulaire</strong> : Accessible avec validation HTML5</li>
+                                <li><strong>Navigation sticky</strong> : Reste fixée au scroll</li>
+                                <li><strong>5 breakpoints</strong> : Mobile, phablet, tablette, desktop, XL</li>
+                                <li><strong>Animations CSS</strong> : Minimum 5 animations différentes</li>
+                            </ul>
+                        </div>
+                        <div class="project-deliverables">
+                            <h5><i class="bi bi-folder-check me-2"></i>Livrables :</h5>
+                            <ul>
+                                <li>index.html (structure sémantique HTML5)</li>
+                                <li>styles.css (CSS organisé, commenté, mobile-first)</li>
+                                <li>Dossier images/ avec toutes les ressources optimisées</li>
+                                <li>README.md documentant votre démarche</li>
+                                <li>Captures d'écran responsive (mobile, tablette, desktop)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 2 -->
+                <div class="col-lg-6 fade-in">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="project-number">PROJET 2</span>
+                            <span class="project-duration" style="font-size: 1.2rem;"><i class="bi bi-clock me-2"></i>8-10 heures</span>
+                        </div>
+                        <h3 class="project-title">
+                            <i class="bi bi-grid-3x3-gap me-2" style="color: var(--accent-green);"></i>
+                            Dashboard admin responsive
+                        </h3>
+                        <div class="project-tags">
+                            <span class="tag-project">CSS Grid</span>
+                            <span class="tag-project">Flexbox</span>
+                            <span class="tag-project">JavaScript</span>
+                            <span class="tag-project">Charts</span>
+                        </div>
+                        <p class="project-desc">
+                            Créez un dashboard d'administration avec : sidebar de navigation, header avec 
+                            profil, widgets (stats, graphiques), tableau de données, notifications. 
+                            Layout Grid complexe avec zones qui s'étendent sur plusieurs colonnes/lignes.
+                        </p>
+                        <div class="project-requirements">
+                            <h4><i class="bi bi-check2-square me-2"></i>Exigences techniques :</h4>
+                            <ul>
+                                <li><strong>Layout Grid avancé</strong> : grid-template-areas avec sidebar, header, main, footer</li>
+                                <li><strong>Sidebar</strong> : Navigation avec icônes et états actifs</li>
+                                <li><strong>Header</strong> : Recherche, notifications, profil utilisateur</li>
+                                <li><strong>Widgets</strong> : Cards avec statistiques (Grid 3x2 responsive)</li>
+                                <li><strong>Graphiques simulés</strong> : Barres CSS pour visualiser des données</li>
+                                <li><strong>Tableau</strong> : Responsive avec scroll horizontal sur mobile</li>
+                                <li><strong>Dark mode</strong> : Toggle JavaScript pour changer de thème</li>
+                                <li><strong>Animations</strong> : Transitions fluides sur tous les éléments</li>
+                            </ul>
+                        </div>
+                        <div class="project-deliverables">
+                            <h5><i class="bi bi-folder-check me-2"></i>Livrables :</h5>
+                            <ul>
+                                <li>index.html (structure dashboard complète)</li>
+                                <li>styles.css (Grid avancé, thème clair/sombre)</li>
+                                <li>script.js (toggle dark mode, interactions)</li>
+                                <li>Dossier images/ avec icônes et avatars</li>
+                                <li>Documentation technique du layout Grid</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 3 -->
+                <div class="col-lg-6 fade-in">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="project-number">PROJET 3</span>
+                            <span class="project-duration" style="font-size: 1.2rem;"><i class="bi bi-clock me-2"></i>10-12 heures</span>
+                        </div>
+                        <h3 class="project-title">
+                            <i class="bi bi-palette me-2" style="color: var(--accent-orange);"></i>
+                            Maquette Figma + Intégration complète
+                        </h3>
+                        <div class="project-tags">
+                            <span class="tag-project">Figma</span>
+                            <span class="tag-project">Design System</span>
+                            <span class="tag-project">Intégration</span>
+                        </div>
+                        <p class="project-desc">
+                            Créez d'abord sur Figma la maquette complète d'un site e-commerce (5 pages : 
+                            accueil, catalogue, fiche produit, panier, checkout), puis intégrez-la en HTML/CSS 
+                            en respectant pixel-perfect la maquette.
+                        </p>
+                        <div class="project-requirements">
+                            <h4><i class="bi bi-check2-square me-2"></i>Exigences techniques :</h4>
+                            <ul>
+                                <li><strong>Phase Design Figma</strong> :
+                                    <ul>
+                                        <li>Wireframes basse fidélité pour les 5 pages</li>
+                                        <li>Maquettes haute fidélité avec design system complet</li>
+                                        <li>Composants réutilisables (boutons, cards, inputs)</li>
+                                        <li>Variants pour les états (hover, active, disabled)</li>
+                                        <li>Prototype interactif avec navigation</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Phase Intégration</strong> :
+                                    <ul>
+                                        <li>5 pages HTML intégrées pixel-perfect</li>
+                                        <li>CSS organisé avec variables (couleurs, espacements)</li>
+                                        <li>Responsive fidèle aux maquettes mobile/tablet/desktop</li>
+                                        <li>Animations et transitions comme sur le prototype</li>
+                                        <li>Formulaire panier fonctionnel avec JavaScript</li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="project-deliverables">
+                            <h5><i class="bi bi-folder-check me-2"></i>Livrables :</h5>
+                            <ul>
+                                <li><strong>Fichier Figma</strong> avec wireframes, maquettes, composants, prototype</li>
+                                <li><strong>5 fichiers HTML</strong> (index, catalogue, produit, panier, checkout)</li>
+                                <li>styles.css avec design system (variables CSS)</li>
+                                <li>script.js pour interactions (panier, quantité, etc.)</li>
+                                <li>Dossier images/ exportées depuis Figma</li>
+                                <li>Charte graphique PDF (couleurs, typos, composants)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 4 -->
+                <div class="col-lg-6 fade-in">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="project-number">PROJET 4</span>
+                            <span class="project-duration" style="font-size: 1.2rem;"><i class="bi bi-clock me-2"></i>12-15 heures</span>
+                        </div>
+                        <h3 class="project-title">
+                            <i class="bi bi-universal-access me-2" style="color: var(--accent-cyan);"></i>
+                            Application web accessible WCAG AAA
+                        </h3>
+                        <div class="project-tags">
+                            <span class="tag-project">Accessibilité</span>
+                            <span class="tag-project">WCAG</span>
+                            <span class="tag-project">JavaScript</span>
+                        </div>
+                        <p class="project-desc">
+                            Créez une application web complète (to-do list, notes, ou agenda) avec un niveau 
+                            d'accessibilité WCAG AAA. L'objectif est d'obtenir 100% dans Lighthouse Accessibilité 
+                            et de passer tous les tests automatisés (WAVE, axe DevTools).
+                        </p>
+                        <div class="project-requirements">
+                            <h4><i class="bi bi-check2-square me-2"></i>Exigences techniques :</h4>
+                            <ul>
+                                <li><strong>Navigation clavier complète</strong> : Tab, Entrée, Espace, flèches, Échap</li>
+                                <li><strong>Lecteur d'écran optimisé</strong> : Attributs ARIA corrects (role, aria-label, aria-describedby)</li>
+                                <li><strong>Focus visible partout</strong> : Outline 3px sur tous les éléments interactifs</li>
+                                <li><strong>Contraste AAA</strong> : Ratio 7:1 pour texte normal, 4.5:1 pour texte large</li>
+                                <li><strong>Skip links</strong> : Liens d'évitement vers contenu principal</li>
+                                <li><strong>Landmarks ARIA</strong> : header, nav, main, aside, footer</li>
+                                <li><strong>Formulaires accessibles</strong> : Labels, fieldset, legend, erreurs en temps réel</li>
+                                <li><strong>Alerts accessibles</strong> : role="alert" pour notifications</li>
+                                <li><strong>Boutons et liens distincts</strong> : Sémantique correcte</li>
+                                <li><strong>Animations respectueuses</strong> : prefers-reduced-motion</li>
+                                <li><strong>Images</strong> : Alt text pertinents ou role="presentation"</li>
+                                <li><strong>Tests</strong> : Score 100% Lighthouse + 0 erreur WAVE</li>
+                            </ul>
+                        </div>
+                        <div class="project-deliverables">
+                            <h5><i class="bi bi-folder-check me-2"></i>Livrables :</h5>
+                            <ul>
+                                <li>index.html avec sémantique et ARIA parfaits</li>
+                                <li>styles.css avec focus visible et contraste AAA</li>
+                                <li>script.js pour interactions accessibles</li>
+                                <li>README.md documentant toutes les mesures d'accessibilité</li>
+                                <li>Captures Lighthouse montrant 100% accessibilité</li>
+                                <li>Rapport WAVE sans erreurs</li>
+                                <li>Vidéo de démo navigation clavier + lecteur d'écran</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 5 -->
+                <div class="col-lg-6 fade-in">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="project-number">PROJET 5</span>
+                            <span class="project-duration" style="font-size: 1.2rem;"><i class="bi bi-clock me-2"></i>10-12 heures</span>
+                        </div>
+                        <h3 class="project-title">
+                            <i class="bi bi-calendar-event me-2" style="color: var(--accent-green);"></i>
+                            Application de gestion de tâches collaborative
+                        </h3>
+                        <div class="project-tags">
+                            <span class="tag-project">JavaScript avancé</span>
+                            <span class="tag-project">LocalStorage</span>
+                            <span class="tag-project">Drag & Drop</span>
+                            <span class="tag-project">Responsive</span>
+                        </div>
+                        <p class="project-desc">
+                            Développez une application complète de gestion de projets style Trello/Kanban avec colonnes 
+                            (À faire, En cours, Terminé), drag & drop des cartes, création/édition/suppression de tâches, 
+                            filtres avancés, recherche, et système d'équipes avec assignation. Données sauvegardées en localStorage.
+                        </p>
+                        <div class="project-requirements">
+                            <h4><i class="bi bi-check2-square me-2"></i>Fonctionnalités obligatoires :</h4>
+                            <ul>
+                                <li>
+                                    <strong>Système de colonnes Kanban</strong>
+                                    <ul>
+                                        <li>3 colonnes par défaut : À faire, En cours, Terminé</li>
+                                        <li>Possibilité d'ajouter/supprimer des colonnes personnalisées</li>
+                                        <li>Drag & drop fluide entre colonnes avec animations</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <strong>Gestion des tâches</strong>
+                                    <ul>
+                                        <li>Modal de création avec : titre, description, priorité, date limite, assignation</li>
+                                        <li>Édition en double-clic sur une carte</li>
+                                        <li>Suppression avec confirmation</li>
+                                        <li>Codes couleurs selon priorité (haute, moyenne, basse)</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <strong>Fonctionnalités avancées</strong>
+                                    <ul>
+                                        <li>Barre de recherche temps réel</li>
+                                        <li>Filtres : par priorité, par membre d'équipe, par statut</li>
+                                        <li>Compteur de tâches par colonne</li>
+                                        <li>Mode sombre/clair</li>
+                                        <li>Export des données en JSON</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <strong>Design & UX</strong>
+                                    <ul>
+                                        <li>Interface moderne avec glassmorphism</li>
+                                        <li>Animations fluides (entrée/sortie des cartes)</li>
+                                        <li>Responsive parfait (mobile, tablette, desktop)</li>
+                                        <li>Notifications toast pour les actions</li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="project-deliverables">
+                            <h5><i class="bi bi-folder-check me-2"></i>Livrables :</h5>
+                            <ul>
+                                <li><strong>index.html</strong> avec structure sémantique complète</li>
+                                <li><strong>styles.css</strong> organisé en sections (reset, variables, layout, components, utilities)</li>
+                                <li><strong>app.js</strong> modulaire avec fonctions bien organisées et commentées</li>
+                                <li><strong>README.md</strong> avec guide d'utilisation et captures d'écran</li>
+                                <li><strong>Documentation</strong> technique des fonctions JavaScript</li>
+                                <li><strong>Fichier JSON</strong> d'exemple avec données de test</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 6 -->
+                <div class="col-lg-6 fade-in">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="project-number">PROJET 6</span>
+                            <span class="project-duration" style="font-size: 1.2rem;"><i class="bi bi-clock me-2"></i>14-16 heures</span>
+                        </div>
+                        <h3 class="project-title">
+                            <i class="bi bi-film me-2" style="color: var(--accent-purple);"></i>
+                            Application de recherche de films (API TMDB)
+                        </h3>
+                        <div class="project-tags">
+                            <span class="tag-project">API REST</span>
+                            <span class="tag-project">JavaScript ES6+</span>
+                            <span class="tag-project">Async/Await</span>
+                            <span class="tag-project">Responsive</span>
+                        </div>
+                        <p class="project-desc">
+                            Créez une application complète de recherche de films utilisant l'API The Movie Database (TMDB). 
+                            Affichage des films populaires, recherche, filtres avancés, page de détails avec bande-annonce, 
+                            système de favoris, et recommandations personnalisées. Interface Netflix-style moderne.
+                        </p>
+                        <div class="project-requirements">
+                            <h4><i class="bi bi-check2-square me-2"></i>Fonctionnalités obligatoires :</h4>
+                            <ul>
+                                <li>
+                                    <strong>Page d'accueil</strong>
+                                    <ul>
+                                        <li>Hero section avec film mis en avant (carousel automatique)</li>
+                                        <li>Sections : Tendances, Mieux notés, À venir</li>
+                                        <li>Carrousel horizontal scrollable par catégorie</li>
+                                        <li>Hover cards avec infos (note, année, genres)</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <strong>Recherche et filtres</strong>
+                                    <ul>
+                                        <li>Barre de recherche avec suggestions en temps réel</li>
+                                        <li>Filtres : par genre, année, note minimale</li>
+                                        <li>Tri : popularité, date de sortie, note</li>
+                                        <li>Pagination infinie ou numérotée</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <strong>Page détails film</strong>
+                                    <ul>
+                                        <li>Header avec backdrop et poster</li>
+                                        <li>Informations : synopsis, casting, durée, genres, budget</li>
+                                        <li>Lecteur de bande-annonce YouTube intégré</li>
+                                        <li>Section "Films similaires"</li>
+                                        <li>Bouton "Ajouter aux favoris" fonctionnel</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <strong>Système de favoris</strong>
+                                    <ul>
+                                        <li>Page dédiée "Mes favoris"</li>
+                                        <li>Sauvegarde dans localStorage</li>
+                                        <li>Compteur dans le header</li>
+                                        <li>Animation ajout/retrait</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <strong>Performance et UX</strong>
+                                    <ul>
+                                        <li>Lazy loading des images</li>
+                                        <li>Loading states avec skeleton screens</li>
+                                        <li>Gestion des erreurs API avec retry</li>
+                                        <li>Debounce sur la recherche</li>
+                                        <li>Transitions fluides entre les pages</li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="project-deliverables">
+                            <h5><i class="bi bi-folder-check me-2"></i>Livrables :</h5>
+                            <ul>
+                                <li><strong>index.html, details.html, favorites.html</strong></li>
+                                <li><strong>styles.css</strong> avec design system cohérent</li>
+                                <li><strong>api.js</strong> module pour tous les appels API</li>
+                                <li><strong>app.js</strong> logique principale de l'application</li>
+                                <li><strong>utils.js</strong> fonctions utilitaires</li>
+                                <li><strong>.env.example</strong> pour la clé API</li>
+                                <li><strong>README.md</strong> avec instructions d'installation</li>
+                                <li><strong>Captures d'écran</strong> de toutes les pages</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 7 -->
+                <div class="col-lg-6 fade-in">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="project-number">PROJET 7</span>
+                            <span class="project-duration" style="font-size: 1.2rem;"><i class="bi bi-clock me-2"></i>16-20 heures</span>
+                        </div>
+                        <h3 class="project-title">
+                            <i class="bi bi-shop me-2" style="color: var(--accent-blue);"></i>
+                            Site e-commerce complet responsive
+                        </h3>
+                        <div class="project-tags">
+                            <span class="tag-project">Projet Full-Stack Front</span>
+                            <span class="tag-project">JavaScript</span>
+                            <span class="tag-project">Panier</span>
+                            <span class="tag-project">Figma</span>
+                        </div>
+                        <p class="project-desc">
+                            Projet complet de A à Z : conception sur Figma d'un site e-commerce moderne, puis intégration 
+                            HTML/CSS/JS avec catalogue de produits, système de filtres, panier d'achat fonctionnel, 
+                            processus de commande, système de notation, et page de profil utilisateur. Le tout parfaitement responsive 
+                            et accessible.
+                        </p>
+                        <div class="project-requirements">
+                            <h4><i class="bi bi-check2-square me-2"></i>Phase 1 - Design Figma (4-5h) :</h4>
+                            <ul>
+                                <li>
+                                    <strong>Wireframes</strong> : Croquis basse fidélité de toutes les pages
+                                </li>
+                                <li>
+                                    <strong>Design System</strong>
+                                    <ul>
+                                        <li>Palette de couleurs (primaire, secondaire, accent, neutres)</li>
+                                        <li>Typographie (2-3 polices avec hiérarchie claire)</li>
+                                        <li>Composants réutilisables (boutons, cards, inputs, badges)</li>
+                                        <li>Espacements et grille (8px grid system)</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <strong>Maquettes haute fidélité</strong>
+                                    <ul>
+                                        <li>Accueil (hero, catégories, produits vedettes)</li>
+                                        <li>Catalogue (grille produits, sidebar filtres)</li>
+                                        <li>Fiche produit (galerie, infos, avis, produits similaires)</li>
+                                        <li>Panier</li>
+                                        <li>Checkout (formulaire commande)</li>
+                                        <li>Profil utilisateur</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <strong>Responsive</strong> : Versions mobile, tablette, desktop pour chaque page
+                                </li>
+                                <li>
+                                    <strong>Prototype interactif</strong> : Navigation entre pages avec transitions
+                                </li>
+                            </ul>
+                            
+                            <h4 class="mt-4"><i class="bi bi-code-slash me-2"></i>Phase 2 - Développement (12-15h) :</h4>
+                            <ul>
+                                <li>
+                                    <strong>Pages HTML (structure sémantique)</strong>
+                                    <ul>
+                                        <li>index.html (page d'accueil)</li>
+                                        <li>catalogue.html (liste des produits)</li>
+                                        <li>produit.html (détails d'un produit)</li>
+                                        <li>panier.html (panier d'achat)</li>
+                                        <li>checkout.html (finaliser commande)</li>
+                                        <li>profil.html (espace utilisateur)</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <strong>Fonctionnalités JavaScript</strong>
+                                    <ul>
+                                        <li>Catalogue : filtres par catégorie, prix, note</li>
+                                        <li>Tri : popularité, prix croissant/décroissant</li>
+                                        <li>Recherche en temps réel</li>
+                                        <li>Panier : ajout/retrait produits, quantités, calculs</li>
+                                        <li>Système de notation (étoiles cliquables)</li>
+                                        <li>Galerie produit (thumbnails, zoom, lightbox)</li>
+                                        <li>Favoris avec localStorage</li>
+                                        <li>Formulaire validation checkout</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <strong>CSS avancé</strong>
+                                    <ul>
+                                        <li>Variables CSS pour le design system</li>
+                                        <li>Grid & Flexbox pour les layouts</li>
+                                        <li>Animations au scroll (AOS ou Intersection Observer)</li>
+                                        <li>Hover effects sophistiqués</li>
+                                        <li>Responsive parfait (mobile-first)</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <strong>Accessibilité & Performance</strong>
+                                    <ul>
+                                        <li>Score Lighthouse 90+ sur tous les critères</li>
+                                        <li>Navigation clavier complète</li>
+                                        <li>ARIA labels et roles appropriés</li>
+                                        <li>Images optimisées (WebP + lazy loading)</li>
+                                        <li>SEO: meta tags, Open Graph</li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="project-deliverables">
+                            <h5><i class="bi bi-folder-check me-2"></i>Livrables :</h5>
+                            <ul>
+                                <li><strong>Fichier Figma</strong> complet avec wireframes, design system, maquettes, prototype</li>
+                                <li><strong>6 fichiers HTML</strong> (index, catalogue, produit, panier, checkout, profil)</li>
+                                <li><strong>styles.css</strong> (ou plusieurs fichiers organisés)</li>
+                                <li><strong>scripts/</strong> : app.js, cart.js, products.js, filters.js</li>
+                                <li><strong>data/products.json</strong> : base de données produits</li>
+                                <li><strong>images/</strong> : tous les assets optimisés</li>
+                                <li><strong>README.md</strong> : documentation complète du projet</li>
+                                <li><strong>Charte graphique PDF</strong> exportée depuis Figma</li>
+                                <li><strong>Vidéo de démo</strong> (3-5 min) montrant toutes les fonctionnalités</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <i class="bi bi-code-slash me-2"></i>MODE 83
+                    </div>
+                    <p class="footer-text">
+                        Centre de formation au numérique depuis 1996.<br>
+                        Draguignan, Var (83)
+                    </p>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="text-uppercase small text-white mb-3">Formation</h6>
+                    <div class="footer-links">
+                        <a href="index.html"><i class="bi bi-patch-check me-2"></i>MOIS 2 - CSS avancé & maquettage</a>
+                        <a href="#"><i class="bi bi-clock me-2"></i>105 heures de formation</a>
+                        <a href="#"><i class="bi bi-award me-2"></i>CCP1 Front-end</a>
+                        <a href="#exercices"><i class="bi bi-journal-code me-2"></i>30 exercices pratiques</a>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="text-uppercase small text-white mb-3">Informations</h6>
+                    <div class="footer-links">
+                        <a href="#"><i class="bi bi-calendar-check me-2"></i>Titre RNCP37674</a>
+                        <a href="#"><i class="bi bi-mortarboard me-2"></i>Niveau 5 (Bac+2)</a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4" style="border-color: var(--glass-border);">
+            <div class="text-center">
+                <p class="text-white small mb-0">
+                    © 2026 MODE 83 - MOIS 2 : CSS avancé & maquettage - Formation DWWM
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Retour en haut de la page" type="button" title="Retour en haut" aria-label="Retour en haut de la page">
+        <i class="bi bi-chevron-double-up"></i>
+    </button>
+
+    <!-- Print Button -->
+    <button class="print-btn" id="printBtn" aria-label="Imprimer la page" type="button" title="Imprimer" aria-label="Imprimer la page">
+        <i class="bi bi-printer"></i>
+    </button>
+
+    <!-- Bootstrap 5.3.0 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
+
+    <!-- Script JavaScript personnalisé -->
+    <script src="script.js"></script>
+
+</body>
+</html>
